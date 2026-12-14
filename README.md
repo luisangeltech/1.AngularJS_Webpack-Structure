@@ -1,25 +1,41 @@
-# 1.AngularJS_Webpack-Structure
-Basic Webpack + AngularJS_1.x + Bootstrap structure practice.
+# AngularJS + Webpack
 
-Step 1:
+Estructura mínima para ejecutar una aplicación AngularJS con Webpack 5. Mantiene la API de AngularJS y usa una bifurcación comunitaria con parches de seguridad, ya que el paquete oficial terminó su soporte.
 
-    npm i
+## Requisitos
 
-Step 2: Build the app
-      
-  Build:
-  
-    npm run build
-      
-Step 3: Run the app in Develop mode:
-    
-    npm run dev
-      
-Using:
+- Node.js 22.15 o posterior
+- npm
 
-    webpack
-    webpack-cli
-    webpack-dev-server
-    angular
-    bootstrap-css-only
+## Instalación
 
+```bash
+npm ci
+```
+
+## Comandos
+
+```bash
+npm run dev     # Servidor de desarrollo local en http://localhost:9000
+npm run build   # Genera el paquete de producción en dist/
+npm test        # Ejecuta las pruebas automatizadas
+npm run audit   # Revisa las dependencias instaladas
+```
+
+El servidor de desarrollo escucha únicamente en la interfaz local. No debe usarse para publicar la aplicación; para despliegues, sirve el contenido de `dist/` con un servidor web de producción.
+
+## Estructura
+
+```text
+src/
+  app/
+    app.module.js             # Módulo principal
+    app.component.js          # Componente raíz
+    app.component.html        # Plantilla raíz
+    app.component.css         # Estilos raíz
+    componets/components.js   # Módulo para componentes de la aplicación
+  index.html                  # Documento servido en desarrollo
+webpack.config.js             # Compilación y servidor local
+```
+
+La dependencia `angular` es un alias npm a `@brickhouse-tech/angular-lts`, compatible con el API de AngularJS. Consulta su [repositorio y avisos de seguridad](https://github.com/brickhouse-tech/angular.js) para conocer su mantenimiento y alcance de parches. AngularJS oficial está fuera de soporte; la bifurcación es una dependencia de terceros y no equivale a soporte oficial de Google.
