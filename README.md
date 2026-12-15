@@ -2,6 +2,14 @@
 
 Estructura mínima para ejecutar una aplicación AngularJS con Webpack 5. Mantiene la API de AngularJS y usa una bifurcación comunitaria con parches de seguridad, ya que el paquete oficial terminó su soporte.
 
+## Tecnologías relevantes
+
+- **AngularJS LTS** (`@brickhouse-tech/angular-lts@^1.10.16` bajo el alias `angular`)
+- **Webpack `^5.113.0`**, **webpack-cli `^7.3.3`** y **webpack-dev-server `^6.3.0`**
+- **css-loader `^7.1.5`** y **style-loader `^4.0.0`**
+- **Bootstrap CSS (`bootstrap-css-only ^4.4.1`)**
+- **Node.js `>=22.15`** y ejecutor de pruebas nativo `node --test`
+
 ## Requisitos
 
 - Node.js 22.15 o posterior
